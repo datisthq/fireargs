@@ -1,5 +1,5 @@
 {
-  "name": "fireargs",
+  "name": "fireargs-worker",
   "$schema": "node_modules/wrangler/config-schema.json",
   "compatibility_date": "2026-04-01",
   "preview_urls": true,
